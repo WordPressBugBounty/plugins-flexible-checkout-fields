@@ -371,7 +371,7 @@ class Flexible_Checkout_Fields_Disaplay_Options {
 			if ( ( isset( $field['custom_field'] ) && $field['custom_field'] == '1' ) ) {
 				$val = '';
 				if ( $fcf_field->is_custom_field() && $fcf_field->get_display_on_option_show_label() === '1' ) {
-					$val = strip_tags( wpdesk__( $field['label'], 'flexible-checkout-fields' ) ) . ': ';
+					$val = esc_html( strip_tags( wpdesk__( $field['label'], 'flexible-checkout-fields' ) ) ) . ': ';
 				}
 
 				$meta_value = wpdesk_get_order_meta( $order, '_' . $field_key, true );
@@ -380,7 +380,7 @@ class Flexible_Checkout_Fields_Disaplay_Options {
 			}
 
 			$val = $this->flexible_invoices_ask_field_integration( $val, $field, $field_key, $fields );
-			$val = wp_kses_post( $val );
+			$val = esc_html( $val );
 
 			$fields[ $field['name'] ] = $val;
 			$fields[ $this->replace_only_first( $address_type . '_', '', $field['name'] ) ] = $val;

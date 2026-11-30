@@ -786,13 +786,13 @@ class Flexible_Checkout_Fields_Plugin extends \FcfVendor\WPDesk\PluginBuilder\Pl
 						) {
 							if ( $value = wpdesk_get_order_meta( $order, '_' . $field['name'], true ) ) {
 								if ( isset( $field['type'] ) ) {
-									$value = apply_filters( 'flexible_checkout_fields_print_value', nl2br( $value ), $field );
+									$value = apply_filters( 'flexible_checkout_fields_print_value', $value, $field );
 								}
 
 								$return[] = sprintf(
 									'<strong>%1$s</strong>: %2$s',
-									strip_tags( $field['label'] ),
-									wp_kses_post( $value )
+									esc_html( strip_tags( $field['label'] ) ),
+									nl2br( esc_html( $value ) )
 								);
 							}
 						}
@@ -801,6 +801,7 @@ class Flexible_Checkout_Fields_Plugin extends \FcfVendor\WPDesk\PluginBuilder\Pl
 			}
 
 			if ( ! empty( $return ) ) {
+				// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				echo '<div class="address_flexible_checkout_fields"><p class="form-field form-field-wide">' . implode( '<br />', $return ) . '</p></div>';
 			}
 		}

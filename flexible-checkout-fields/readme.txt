@@ -4,7 +4,7 @@ Donate link: https://www.wpdesk.net/sk/flexible-checkout-fields-donate/
 Tags: woocommerce checkout fields, woocommerce checkout manager, woocommerce checkout, custom fields, checkout field customizer
 Requires at least: 5.2
 Tested up to: 7.2
-Stable tag: 4.1.46
+Stable tag: 4.1.47
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -700,6 +700,9 @@ Please report security bugs found in the source code of the Flexible Checkout Fi
 If you are upgrading from the old WooCommerce Checkout Fields version (1.1, woocommerce-checkout-fields) make sure to completely delete the old version first. Your settings will be kept. If you install the new version without deleting the old one you may break your WordPress installation.
 
 == Changelog ==
+
+= 4.1.47 - 2026-11-30 =
+* Fixed stored XSS in custom checkout field values displayed in the admin order editor and formatted addresses
 
 = 4.1.46 - 2026-11-26 =
 * Added support for WordPress 7.2

@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpdesk/flexible-checkout-fields',
-        'pretty_version' => '4.1.46',
-        'version' => '4.1.46.0',
-        'reference' => 'd6a3232eeab04b7bd28346f19af0baffd0d483e3',
+        'pretty_version' => '4.1.47',
+        'version' => '4.1.47.0',
+        'reference' => '6a5a551d790bde081b0488ee167409587e1cb871',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -38,9 +38,9 @@
             'dev_requirement' => false,
         ),
         'wpdesk/flexible-checkout-fields' => array(
-            'pretty_version' => '4.1.46',
-            'version' => '4.1.46.0',
-            'reference' => 'd6a3232eeab04b7bd28346f19af0baffd0d483e3',
+            'pretty_version' => '4.1.47',
+            'version' => '4.1.47.0',
+            'reference' => '6a5a551d790bde081b0488ee167409587e1cb871',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
