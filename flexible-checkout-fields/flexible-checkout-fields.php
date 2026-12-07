@@ -3,7 +3,7 @@
  * Plugin Name: Flexible Checkout Fields
  * Plugin URI: https://www.wpdesk.net/sk/flexible-checkout-fields-plugin/
  * Description: Manage your WooCommerce checkout fields. Change order, labels, placeholders and add new fields.
- * Version: 4.1.47
+ * Version: 4.1.48
  * Author: WP Desk
  * Author URI: https://www.wpdesk.net/sk/flexible-checkout-fields-author/
  * Text Domain: flexible-checkout-fields
@@ -11,7 +11,7 @@
  * Requires at least: 6.4
  * Tested up to: 7.2
  * WC requires at least: 11.0
- * WC tested up to: 11.3
+ * WC tested up to: 11.4
  * Requires PHP: 7.4
  *
  * Copyright 2023 WP Desk Ltd.
@@ -38,7 +38,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 } // Exit if accessed directly
 
 /* THIS VARIABLE CAN BE CHANGED AUTOMATICALLY */
-$plugin_version = '4.1.47';
+$plugin_version = '4.1.48';
 
 /*
  * Update when conditions are met:
